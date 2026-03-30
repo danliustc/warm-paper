@@ -1,0 +1,53 @@
+/* ==UserStyle==
+@name           claude-rebuild
+@namespace      github.com/yourname/claude-rebuild
+@version        0.1.0
+@description    Warm paper-like browser style inspired by Claude
+@author         Dan
+==/UserStyle== */
+
+:root {
+  --cr-bg: #FAF7F2;
+  --cr-surface: #F3EEE7;
+  --cr-surface-2: #ECE5DC;
+  --cr-fg: #3B342E;
+  --cr-muted: #A69C90;
+  --cr-accent: #9C6B2F;
+  --cr-green: #7F936F;
+  --cr-blue: #7E97B1;
+  --cr-purple: #947F9C;
+  --cr-red: #B46A61;
+  --cr-selection: #E9E2D8;
+}
+
+html, body {
+  background: var(--cr-bg) !important;
+  color: var(--cr-fg) !important;
+}
+
+a {
+  color: var(--cr-accent) !important;
+}
+
+code, pre, kbd, samp {
+  background: var(--cr-surface) !important;
+  color: var(--cr-fg) !important;
+  border-radius: 6px;
+}
+
+blockquote {
+  background: var(--cr-surface) !important;
+  border-left: 4px solid var(--cr-accent) !important;
+  color: var(--cr-fg) !important;
+}
+
+input, textarea, select, button {
+  background: #FFFDFA !important;
+  color: var(--cr-fg) !important;
+  border: 1px solid #DDD3C6 !important;
+}
+
+::selection {
+  background: var(--cr-selection) !important;
+  color: #2A241F !important;
+}

@@ -1,0 +1,93 @@
+{
+  "workbench.colorCustomizations": {
+    "editor.background": "#FAF7F2",
+    "editor.foreground": "#3B342E",
+    "editorCursor.foreground": "#9C6B2F",
+    "editor.selectionBackground": "#E9E2D8",
+    "editor.lineHighlightBackground": "#F3EEE7",
+    "editorIndentGuide.background": "#E5DED3",
+    "editorIndentGuide.activeBackground": "#D8D0C4",
+    "editorLineNumber.foreground": "#A69C90",
+    "editorLineNumber.activeForeground": "#3B342E",
+    "editorWhitespace.foreground": "#E5DED3",
+    "sideBar.background": "#F3EEE7",
+    "activityBar.background": "#ECE5DC",
+    "statusBar.background": "#F6F1EA",
+    "tab.activeBackground": "#FAF7F2",
+    "tab.inactiveBackground": "#F3EEE7",
+    "panel.background": "#F6F1EA",
+    "input.background": "#FFFDFA",
+    "dropdown.background": "#FFFDFA",
+    "focusBorder": "#9C6B2F",
+    "list.activeSelectionBackground": "#E9E2D8",
+    "list.hoverBackground": "#F3EEE7"
+  },
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "name": "Comment",
+        "scope": ["comment"],
+        "settings": {
+          "foreground": "#A69C90",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "name": "Keywords",
+        "scope": ["keyword", "storage"],
+        "settings": {
+          "foreground": "#9C6B2F"
+        }
+      },
+      {
+        "name": "Strings",
+        "scope": ["string"],
+        "settings": {
+          "foreground": "#7F936F"
+        }
+      },
+      {
+        "name": "Numbers",
+        "scope": ["constant.numeric"],
+        "settings": {
+          "foreground": "#B9834B"
+        }
+      },
+      {
+        "name": "Functions",
+        "scope": ["entity.name.function"],
+        "settings": {
+          "foreground": "#7E97B1"
+        }
+      },
+      {
+        "name": "Variables",
+        "scope": ["variable"],
+        "settings": {
+          "foreground": "#3B342E"
+        }
+      },
+      {
+        "name": "Types",
+        "scope": ["entity.name.type", "support.type"],
+        "settings": {
+          "foreground": "#947F9C"
+        }
+      },
+      {
+        "name": "Constants",
+        "scope": ["constant"],
+        "settings": {
+          "foreground": "#C5A256"
+        }
+      },
+      {
+        "name": "Operators",
+        "scope": ["keyword.operator"],
+        "settings": {
+          "foreground": "#6F8F87"
+        }
+      }
+    ]
+  }
+}

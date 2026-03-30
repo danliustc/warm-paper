@@ -1,0 +1,65 @@
+{
+  "colors": {
+    "accent": {
+      "dark": "#B08A57",
+      "light": "#9C6B2F"
+    },
+    "background": {
+      "dark": "#1E1A16",
+      "light": "#FAF7F2"
+    },
+    "blue": {
+      "dark": "#9AAFC4",
+      "light": "#7E97B1"
+    },
+    "cyan": {
+      "dark": "#8FAFB0",
+      "light": "#6E8F90"
+    },
+    "green": {
+      "dark": "#9BAE8C",
+      "light": "#7F936F"
+    },
+    "groupedBackground": {
+      "dark": "#191613",
+      "light": "#F3EEE7"
+    },
+    "indigo": {
+      "dark": "#A29BB8",
+      "light": "#857EA0"
+    },
+    "orange": {
+      "dark": "#D2A070",
+      "light": "#B9834B"
+    },
+    "purple": {
+      "dark": "#B2A0B8",
+      "light": "#947F9C"
+    },
+    "red": {
+      "dark": "#C4877E",
+      "light": "#B46A61"
+    },
+    "secondaryGroupedBackground": {
+      "dark": "#26211C",
+      "light": "#FFFDFA"
+    },
+    "tabBarBackground": {
+      "dark": "#231E19",
+      "light": "#F6F1EA"
+    },
+    "teal": {
+      "dark": "#8FAAA3",
+      "light": "#6F8F87"
+    },
+    "tertiaryGroupedBackground": {
+      "dark": "#312A24",
+      "light": "#ECE5DC"
+    },
+    "yellow": {
+      "dark": "#D6B97A",
+      "light": "#C5A256"
+    }
+  },
+  "name": "claude-rebuild"
+}
