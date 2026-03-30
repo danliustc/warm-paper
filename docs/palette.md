@@ -1,4 +1,4 @@
-# claude-rebuild palette
+# Warm Paper palette
 
 ## 核心颜色
 

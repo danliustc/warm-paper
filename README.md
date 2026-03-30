@@ -1,6 +1,6 @@
-# claude-rebuild
+# Warm Paper
 
-一个偏 Claude 风格的个人主题仓库。
+一个以温暖纸感和低饱和棕金色为核心的个人主题仓库。
 
 这套主题的目标不是精确复刻官方界面，而是提炼出一组稳定的视觉约束：
 
@@ -11,16 +11,20 @@
 
 ## 当前内容
 
-- `themes/app/claude-rebuild.json`
+- `themes/app/warm-paper.json`
   - 通用 app 配色 JSON
-- `terminal/iterm2/claude-rebuild.itermcolors`
+- `terminal/iterm2/warm-paper.itermcolors`
   - iTerm2 主题文件
-- `editors/vscode/claude-rebuild-color-customizations.jsonc`
+- `editors/vscode/warm-paper-color-customizations.jsonc`
   - VS Code 配色片段
-- `browser/stylus/claude-rebuild.user.css`
+- `browser/stylus/warm-paper.user.css`
   - 浏览器通用用户样式起步版
 - `docs/palette.md`
   - 调色思路与主色板
+
+## 示例
+
+![Warm Paper sample](./egern-sample.jpg)
 
 ## 设计原则
 
@@ -58,33 +62,27 @@
 ## 使用方式
 
 ### App JSON
-把 `themes/app/claude-rebuild.json` 导入你的应用，或者手动复制色值。
+把 `themes/app/warm-paper.json` 导入你的应用，或者手动复制色值。
 
 ### iTerm2
 在 iTerm2 中打开：
 
 `Settings → Profiles → Colors → Color Presets → Import`
 
-然后选择 `terminal/iterm2/claude-rebuild.itermcolors`。
+然后选择 `terminal/iterm2/warm-paper.itermcolors`。
 
 ### VS Code
-打开你的 `settings.json`，把 `editors/vscode/claude-rebuild-color-customizations.jsonc` 里的内容合并进去。
+打开你的 `settings.json`，把 `editors/vscode/warm-paper-color-customizations.jsonc` 里的内容合并进去。
 
 ### Stylus
-安装 Stylus 后，把 `browser/stylus/claude-rebuild.user.css` 导入或新建样式粘贴进去。
+安装 Stylus 后，把 `browser/stylus/warm-paper.user.css` 导入或新建样式粘贴进去。
 
 ## 后续计划
 
 - 增加 Chrome / Helium 外壳配色说明
 - 增加 Cursor / Obsidian 版本
 - 增加 Git diff / delta / bat / starship 终端生态配套
-- 增加深色版 `claude-rebuild-dark`
-
-## 建议仓库名
-
-- `claude-rebuild`
-- `claude-rebuild-theme`
-- `warm-paper-ui`
+- 增加深色版 `warm-paper-dark`
 
 ## License
 
